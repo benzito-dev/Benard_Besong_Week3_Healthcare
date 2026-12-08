@@ -106,7 +106,7 @@ Rates are shown with patient counts in brackets.
 
 A Power BI dashboard, *Healthcare Stroke Insights*, presents the results for patients aged 35 and over. It has cards for Total Patients (3,265), Stroke Cases (246) and Stroke Rate (7.53%), bar charts of stroke rate by glucose band, by hypertension and heart disease, by age group and by work type, and slicers for age group, smoking status, heart disease and hypertension.
 
-&#91;![alt text](Dashboard-screenshot.png)
+![alt text](Dashboard-screenshot.png)
 
 ## 6. Screening recommendations
 
